@@ -1,1 +1,0 @@
-# Police-Help-Server-Kazi
